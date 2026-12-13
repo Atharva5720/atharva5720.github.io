@@ -1,0 +1,149 @@
+[
+  {
+    "objectID": "talks.html",
+    "href": "talks.html",
+    "title": "Talks & Outputs",
+    "section": "",
+    "text": "The temporal architecture underlying intrinsic human brain dynamics (working title). Manuscript in preparation."
+  },
+  {
+    "objectID": "talks.html#publications",
+    "href": "talks.html#publications",
+    "title": "Talks & Outputs",
+    "section": "",
+    "text": "The temporal architecture underlying intrinsic human brain dynamics (working title). Manuscript in preparation."
+  },
+  {
+    "objectID": "talks.html#talks",
+    "href": "talks.html#talks",
+    "title": "Talks & Outputs",
+    "section": "Talks",
+    "text": "Talks\n\nFunctional asymmetries in intrinsic brain dynamics emerge from factors beyond simplistic structural constraints. MSc dissertation defence, NBRC · Jul 2025 slides\nUnravelling the temporal processing hierarchy. Journal club, NBRC · May 2025 slides\nEfficiency vs. robustness of code across primate brains. Journal club, NBRC · Aug 2024 slides\nBursting behaviour in the Hindmarsh–Rose neuron. Computational neuroscience course, NBRC · Dec 2023 slides"
+  },
+  {
+    "objectID": "talks.html#team-project-presentations",
+    "href": "talks.html#team-project-presentations",
+    "title": "Talks & Outputs",
+    "section": "Team project presentations",
+    "text": "Team project presentations\n\nGimple, S., Mohseni, H., Muscarella, T., Parolekar, A., Supraja, V. Investigating hierarchical similarity in CNNs and human vision. Neuromatch Academy: Deep Learning · Jul 2025 slides\nParolekar, A., Lakhani, G., Lu, J., Inchauspe, J., Abbas, S. Classification algorithm using waveform features elucidates perception at the behavioural scale. Neuromatch Academy: Computational Neuroscience · Jul 2024 slides\nMankili, A., Chatur, A., Parolekar, A., Jain, R., Pal, T. Studying network complexity. CAMP 2024, IISER Pune · Jul 2024 slides\nParolekar, A., Chockalingam, B., Gupta, D., Gokul, G., Shreelekha, S. Effects of differential dendritic input on somatic activity and neural firing. CAMP 2024, IISER Pune · Jul 2024 slides"
+  },
+  {
+    "objectID": "talks.html#writing",
+    "href": "talks.html#writing",
+    "title": "Talks & Outputs",
+    "section": "Writing",
+    "text": "Writing\n\nDegeneracy: the backbone of evolution. Popular-science article, NBRC Lens · Jul 2025 read"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Atharva Parolekar",
+    "section": "",
+    "text": "I study the timing of communication between brain regions: how long activity takes to propagate, how this differs between hemispheres, along the cortical hierarchy and across the lifespan, and how it supports cognition.\nI completed an MSc in Neuroscience at the National Brain Research Centre, India (2025), with Prof. Arpan Banerjee, and have continued my dissertation project independently since. I then taught statistics and research methods as a Teaching Fellow at Ashoka University. I am now looking for a PhD position.\nIn the long term, I want to lead a lab that combines recording modalities to study neural dynamics across spatial and temporal scales."
+  },
+  {
+    "objectID": "index.html#research-interests",
+    "href": "index.html#research-interests",
+    "title": "Atharva Parolekar",
+    "section": "Research interests",
+    "text": "Research interests\nHow neural dynamics vary across regions, timescales, cognitive contexts and the lifespan, how structure shapes them, and how they support computation and behaviour. In particular:\n\nHow propagation delays relate to intrinsic timescales and to travelling waves\nHow timing between regions adapts to cognitive demands and predicts behaviour\nHow hemispheric and hierarchical organisation shape large-scale timing"
+  },
+  {
+    "objectID": "index.html#contact",
+    "href": "index.html#contact",
+    "title": "Atharva Parolekar",
+    "section": "Contact",
+    "text": "Contact\n\n\n\n\n Email\n LinkedIn\n GitHub\n ORCID"
+  },
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "CV",
+    "section": "",
+    "text": "Download CV (PDF)"
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "CV",
+    "section": "Education",
+    "text": "Education\nMSc in Neuroscience, National Brain Research Centre, Gurugram, India · 2023–2025\nDistinction (81.85%). Dissertation in the Cognitive Brain Dynamics Lab, advised by Prof. Arpan Banerjee.\nBTech in Pharmaceuticals and Fine Chemicals Technology, Dr. Babasaheb Ambedkar Marathwada University, India · 2018–2022\nCGPA 8.49/10 (A+). Thesis: structure-guided design of a clozapine derivative with stronger in silico affinity for D2, D4 and 5-HT2A receptors."
+  },
+  {
+    "objectID": "cv.html#research",
+    "href": "cv.html#research",
+    "title": "CV",
+    "section": "Research",
+    "text": "Research\nThe temporal architecture underlying intrinsic human brain dynamics · 2024–present\nAvalanche-based propagation delays from source-resolved MEG in ~450 adults, related to diffusion tractography and modelled with hierarchical GAMs. Details."
+  },
+  {
+    "objectID": "cv.html#teaching",
+    "href": "cv.html#teaching",
+    "title": "CV",
+    "section": "Teaching",
+    "text": "Teaching\nTeaching Fellow, Statistics and Research Methods II, Department of Psychology, Ashoka University · Sep–Dec 2025\nTaught and mentored 30+ undergraduates designing and running surveys and factorial experiments."
+  },
+  {
+    "objectID": "cv.html#talks-and-outputs",
+    "href": "cv.html#talks-and-outputs",
+    "title": "CV",
+    "section": "Talks and outputs",
+    "text": "Talks and outputs\nSee Talks & Outputs."
+  },
+  {
+    "objectID": "cv.html#schools-and-training",
+    "href": "cv.html#schools-and-training",
+    "title": "CV",
+    "section": "Schools and training",
+    "text": "Schools and training\n\nNeuromatch Academy: Deep Learning · 2025\nNeuromatch Academy: Computational Neuroscience · 2024\nComputational Approaches to Memory and Plasticity (CAMP), IISER Pune · 2024\nBangalore Cognition Workshop, IISc · 2024"
+  },
+  {
+    "objectID": "cv.html#skills",
+    "href": "cv.html#skills",
+    "title": "CV",
+    "section": "Skills",
+    "text": "Skills\n\n\n\n\n\n\n\nProgramming\nR (mgcv, gratia, tidyverse), MATLAB, Python, Bash, LaTeX, Git\n\n\nStatistics and ML\nHierarchical GAMs, random-effects models, bootstrap and FDR-controlled inference, encoding models, random forests\n\n\nNeural data\nSource-resolved MEG (Brainstorm), diffusion tractography (MRtrix), EEG, ECoG, fMRI\n\n\nModelling\nBrian2, NEURON, MOOSE, XPPAUT\n\n\nComputing\nHPC batch jobs (SDSC Expanse), ggplot2 figures"
+  },
+  {
+    "objectID": "cv.html#awards",
+    "href": "cv.html#awards",
+    "title": "CV",
+    "section": "Awards",
+    "text": "Awards\n\nCSIR-UGC NET Life Sciences, Junior Research Fellowship (96th percentile) · 2025\nBRIC-NBRC Master’s Fellowship · 2023–2025\nGATE Biotechnology (98th percentile) · 2023\nJAM Biotechnology (95th percentile) · 2023"
+  },
+  {
+    "objectID": "cv.html#service",
+    "href": "cv.html#service",
+    "title": "CV",
+    "section": "Service",
+    "text": "Service\n\nFounding committee member, NBRC student newsletter · 2024–2025\nCommittee member, NBRC journal club · 2024–2025"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "MSc dissertation (2024–2025), continued independently. Manuscript in preparation.\nStarting question. The two hemispheres specialise for different functions. I asked whether they also differ in how fast activity propagates between regions, and whether white-matter structure explains these asymmetries.\nHow it grew. Pair-level delays turned out to form two regimes: a frequent short-delay regime and a rarer long-delay regime, which behave differently. The project now asks how both regimes vary with white matter, between hemispheres, along the sensorimotor–association hierarchy and across the adult lifespan.\nData and methods.\n\nResting-state MEG and diffusion MRI from about 450 adults across the lifespan (Cam-CAN)\nSource reconstruction (Brainstorm) and subject-specific tractography with ACT and SIFT2 (MRtrix)\nDirected onset-to-onset delays from neuronal avalanches, split into short- and long-delay regimes\nLaterality indices for delays and tracts, and parcel ranks on the sensorimotor–association axis\nHierarchical GAMs in R (mgcv) with random effects, subject-level bootstraps and FDR control"
+  },
+  {
+    "objectID": "research.html#the-temporal-architecture-underlying-intrinsic-human-brain-dynamics",
+    "href": "research.html#the-temporal-architecture-underlying-intrinsic-human-brain-dynamics",
+    "title": "Research",
+    "section": "",
+    "text": "MSc dissertation (2024–2025), continued independently. Manuscript in preparation.\nStarting question. The two hemispheres specialise for different functions. I asked whether they also differ in how fast activity propagates between regions, and whether white-matter structure explains these asymmetries.\nHow it grew. Pair-level delays turned out to form two regimes: a frequent short-delay regime and a rarer long-delay regime, which behave differently. The project now asks how both regimes vary with white matter, between hemispheres, along the sensorimotor–association hierarchy and across the adult lifespan.\nData and methods.\n\nResting-state MEG and diffusion MRI from about 450 adults across the lifespan (Cam-CAN)\nSource reconstruction (Brainstorm) and subject-specific tractography with ACT and SIFT2 (MRtrix)\nDirected onset-to-onset delays from neuronal avalanches, split into short- and long-delay regimes\nLaterality indices for delays and tracts, and parcel ranks on the sensorimotor–association axis\nHierarchical GAMs in R (mgcv) with random effects, subject-level bootstraps and FDR control"
+  },
+  {
+    "objectID": "research.html#next-questions",
+    "href": "research.html#next-questions",
+    "title": "Research",
+    "section": "Next questions",
+    "text": "Next questions\n\nTimescales: are propagation delays coordinated with each region’s intrinsic timescale along the hierarchy?\nTravelling waves: do avalanche-based delays follow the direction and speed of travelling waves?\nCognitive contexts: do delays reorganise between rest and tasks, and do they predict behaviour?\nMeasurement: which delay features hold up across recording scales, from spikes to MEG?"
+  },
+  {
+    "objectID": "research.html#training-projects",
+    "href": "research.html#training-projects",
+    "title": "Research",
+    "section": "Training projects",
+    "text": "Training projects\n\nHierarchies in biological and artificial vision (Neuromatch Academy, 2025): fMRI encoding models with CNN features\nPerception at the behavioural timescale (Neuromatch Academy, 2024): face versus house decoding from human ECoG\nNetwork complexity (CAMP, IISER Pune, 2024): Izhikevich network simulations\nDendritic inputs (CAMP, IISER Pune, 2024): pyramidal-neuron morphologies in MOOSE"
+  }
+]
