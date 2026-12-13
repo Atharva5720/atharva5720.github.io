@@ -1,0 +1,29 @@
+project:
+  type: website
+
+website:
+  title: "Atharva Parolekar"
+  site-url: "https://atharva5720.github.io"
+  description: "Computational and systems neuroscience: timing of activity and communication between brain regions."
+  navbar:
+    left:                       # centred by styles.css
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: talks.qmd
+        text: Talks & Outputs
+      - href: cv.qmd
+        text: CV
+  page-footer:
+    left: "© 2026 Atharva Parolekar"
+    right: "Built with [Quarto](https://quarto.org)"
+
+format:
+  html:
+    theme:
+      dark: [cyborg, custom-dark.scss]     # listed first = default
+      light: [flatly, custom-light.scss]
+    css: styles.css
+    toc: false
+    page-layout: article

@@ -1,0 +1,31 @@
+---
+title: "Atharva Parolekar"
+subtitle: "Computational and systems neuroscience"
+---
+
+I study the timing of communication between brain regions: how long activity takes to propagate, how this differs between hemispheres, along the cortical hierarchy and across the lifespan, and how it supports cognition.
+
+I completed an MSc in Neuroscience at the [National Brain Research Centre](https://www.nbrc.ac.in/), India (2025), with Prof. Arpan Banerjee, and have continued my dissertation project independently since. I then taught statistics and research methods as a Teaching Fellow at Ashoka University. I am now looking for a PhD position.
+
+In the long term, I want to lead a lab that combines recording modalities to study neural dynamics across spatial and temporal scales.
+
+## Research interests
+
+How neural dynamics vary across regions, timescales, cognitive contexts and the lifespan, how structure shapes them, and how they support computation and behaviour. In particular:
+
+- How propagation delays relate to intrinsic timescales and to travelling waves
+- How timing between regions adapts to cognitive demands and predicts behaviour
+- How hemispheric and hierarchical organisation shape large-scale timing
+
+## Contact
+
+::: {.profile-card}
+![](files/headshot.jpg){.headshot fig-alt="Headshot of Atharva Parolekar"}
+
+::: {.profile-links}
+- [<i class="bi bi-envelope"></i> Email](mailto:atharva.parolekar@gmail.com)
+- [<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/atharva-parolekar)
+- [<i class="bi bi-github"></i> GitHub](https://github.com/atharva5720)
+- [<i class="bi bi-person-badge"></i> ORCID](https://orcid.org/0009-0004-0253-2294)
+:::
+:::

@@ -1,0 +1,32 @@
+---
+title: "Talks & Outputs"
+---
+
+<!--
+HOW THE LINK PILLS WORK
+- A pill with {.pill .off} is hidden. Delete " .off" to show it: {.pill}
+- Slides kept in this site: save as PDF into files/slides/ and point the pill there.
+- Slides hosted elsewhere (Google Drive, Zenodo, OSF...): paste that URL instead.
+-->
+
+## Publications
+
+- *The temporal architecture underlying intrinsic human brain dynamics* (working title). Manuscript in preparation.
+
+## Talks
+
+- *Functional asymmetries in intrinsic brain dynamics emerge from factors beyond simplistic structural constraints.* MSc dissertation defence, NBRC · Jul 2025 [slides](files/slides/dissertation-defence.pdf){.pill}
+- *Unravelling the temporal processing hierarchy.* Journal club, NBRC · May 2025 [slides](files/slides/temporal-hierarchy-jc.pdf){.pill}
+- *Efficiency vs. robustness of code across primate brains.* Journal club, NBRC · Aug 2024 [slides](files/slides/code-efficiency-jc.pdf){.pill}
+- *Bursting behaviour in the Hindmarsh–Rose neuron.* Computational neuroscience course, NBRC · Dec 2023 [slides](files/slides/hindmarsh-rose.pdf){.pill}
+
+## Team project presentations
+
+- Gimple, S., Mohseni, H., Muscarella, T., **Parolekar, A.**, Supraja, V. *Investigating hierarchical similarity in CNNs and human vision.* Neuromatch Academy: Deep Learning · Jul 2025 [slides](files/slides/nm-visual-hierarchy.pdf){.pill}
+- **Parolekar, A.**, Lakhani, G., Lu, J., Inchauspe, J., Abbas, S. *Classification algorithm using waveform features elucidates perception at the behavioural scale.* Neuromatch Academy: Computational Neuroscience · Jul 2024 [slides](files/slides/nm-perception-classification.pdf){.pill}
+- Mankili, A., Chatur, A., **Parolekar, A.**, Jain, R., Pal, T. *Studying network complexity.* CAMP 2024, IISER Pune · Jul 2024 [slides](files/slides/camp-network-complexity.pdf){.pill}
+- **Parolekar, A.**, Chockalingam, B., Gupta, D., Gokul, G., Shreelekha, S. *Effects of differential dendritic input on somatic activity and neural firing.* CAMP 2024, IISER Pune · Jul 2024 [slides](files/slides/camp-dendritic-input.pdf){.pill}
+
+## Writing
+
+- *Degeneracy: the backbone of evolution.* Popular-science article, NBRC Lens · Jul 2025 [read](https://doi.org/10.5281/zenodo.24443328){.pill}

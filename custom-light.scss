@@ -1,0 +1,15 @@
+/*-- scss:defaults --*/
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;600&display=swap');
+
+// Deeper violet for contrast on white
+$primary: #6d28d9;
+$link-color: #6d28d9;
+
+$font-family-sans-serif: "Inter", system-ui, -apple-system, sans-serif;
+$font-family-monospace: "JetBrains Mono", ui-monospace, monospace;
+$headings-font-family: "JetBrains Mono", ui-monospace, monospace;
+
+// Neutral navbar so the violet accent marks the selected tab
+$navbar-bg: #ffffff;
+$navbar-fg: #3f3f46;
+$navbar-hl: #6d28d9;

@@ -1,0 +1,33 @@
+---
+title: "Research"
+---
+
+## The temporal architecture underlying intrinsic human brain dynamics
+
+*MSc dissertation (2024–2025), continued independently. Manuscript in preparation.*
+
+**Starting question.** The two hemispheres specialise for different functions. I asked whether they also differ in how fast activity propagates between regions, and whether white-matter structure explains these asymmetries.
+
+**How it grew.** Pair-level delays turned out to form two regimes: a frequent short-delay regime and a rarer long-delay regime, which behave differently. The project now asks how both regimes vary with white matter, between hemispheres, along the sensorimotor–association hierarchy and across the adult lifespan.
+
+**Data and methods.**
+
+- Resting-state MEG and diffusion MRI from about 450 adults across the lifespan ([Cam-CAN](https://cam-can.mrc-cbu.cam.ac.uk/))
+- Source reconstruction (Brainstorm) and subject-specific tractography with ACT and SIFT2 (MRtrix)
+- Directed onset-to-onset delays from neuronal avalanches, split into short- and long-delay regimes
+- Laterality indices for delays and tracts, and parcel ranks on the sensorimotor–association axis
+- Hierarchical GAMs in R (mgcv) with random effects, subject-level bootstraps and FDR control
+
+## Next questions
+
+- **Timescales:** are propagation delays coordinated with each region's intrinsic timescale along the hierarchy?
+- **Travelling waves:** do avalanche-based delays follow the direction and speed of travelling waves?
+- **Cognitive contexts:** do delays reorganise between rest and tasks, and do they predict behaviour?
+- **Measurement:** which delay features hold up across recording scales, from spikes to MEG?
+
+## Training projects
+
+- **Hierarchies in biological and artificial vision** (Neuromatch Academy, 2025): fMRI encoding models with CNN features
+- **Perception at the behavioural timescale** (Neuromatch Academy, 2024): face versus house decoding from human ECoG
+- **Network complexity** (CAMP, IISER Pune, 2024): Izhikevich network simulations
+- **Dendritic inputs** (CAMP, IISER Pune, 2024): pyramidal-neuron morphologies in MOOSE

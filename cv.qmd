@@ -1,0 +1,56 @@
+---
+title: "CV"
+---
+
+[Download CV (PDF)](files/cv.pdf){.btn .btn-primary}
+
+## Education
+
+**MSc in Neuroscience**, National Brain Research Centre, Gurugram, India · 2023–2025\
+Distinction (81.85%). Dissertation in the Cognitive Brain Dynamics Lab, advised by Prof. Arpan Banerjee.
+
+**BTech in Pharmaceuticals and Fine Chemicals Technology**, Dr. Babasaheb Ambedkar Marathwada University, India · 2018–2022\
+CGPA 8.49/10 (A+). Thesis: structure-guided design of a clozapine derivative with stronger *in silico* affinity for D2, D4 and 5-HT2A receptors.
+
+## Research
+
+**The temporal architecture underlying intrinsic human brain dynamics** · 2024–present\
+Avalanche-based propagation delays from source-resolved MEG in ~450 adults, related to diffusion tractography and modelled with hierarchical GAMs. [Details](research.qmd).
+
+## Teaching
+
+**Teaching Fellow, Statistics and Research Methods II**, Department of Psychology, Ashoka University · Sep–Dec 2025\
+Taught and mentored 30+ undergraduates designing and running surveys and factorial experiments.
+
+## Talks and outputs
+
+See [Talks & Outputs](talks.qmd).
+
+## Schools and training
+
+- Neuromatch Academy: Deep Learning · 2025
+- Neuromatch Academy: Computational Neuroscience · 2024
+- Computational Approaches to Memory and Plasticity (CAMP), IISER Pune · 2024
+- Bangalore Cognition Workshop, IISc · 2024
+
+## Skills
+
+| | |
+|--------|------------------------|
+| Programming | R (mgcv, gratia, tidyverse), MATLAB, Python, Bash, LaTeX, Git |
+| Statistics and ML | Hierarchical GAMs, random-effects models, bootstrap and FDR-controlled inference, encoding models, random forests |
+| Neural data | Source-resolved MEG (Brainstorm), diffusion tractography (MRtrix), EEG, ECoG, fMRI |
+| Modelling | Brian2, NEURON, MOOSE, XPPAUT |
+| Computing | HPC batch jobs (SDSC Expanse), ggplot2 figures |
+
+## Awards
+
+- CSIR-UGC NET Life Sciences, Junior Research Fellowship (96th percentile) · 2025
+- BRIC-NBRC Master's Fellowship · 2023–2025
+- GATE Biotechnology (98th percentile) · 2023
+- JAM Biotechnology (95th percentile) · 2023
+
+## Service
+
+- Founding committee member, NBRC student newsletter · 2024–2025
+- Committee member, NBRC journal club · 2024–2025
