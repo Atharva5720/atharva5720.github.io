@@ -1,6 +1,7 @@
 ---
 title: "Atharva Parolekar"
 subtitle: "Computational and systems neuroscience"
+image: files/social-card.png   # link preview image (otherwise the headshot is used)
 ---
 
 I study the timing of communication between brain regions: how long activity takes to propagate, how this differs between hemispheres, along the cortical hierarchy and across the lifespan, and how it supports cognition.

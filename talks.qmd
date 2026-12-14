@@ -7,6 +7,7 @@ HOW THE LINK PILLS WORK
 - A pill with {.pill .off} is hidden. Delete " .off" to show it: {.pill}
 - Slides kept in this site: save as PDF into files/slides/ and point the pill there.
 - Slides hosted elsewhere (Google Drive, Zenodo, OSF...): paste that URL instead.
+- PDFs and outside links open in a new tab automatically.
 -->
 
 ## Publications

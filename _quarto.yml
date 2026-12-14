@@ -5,6 +5,10 @@ website:
   title: "Atharva Parolekar"
   site-url: "https://atharva5720.github.io"
   description: "Computational and systems neuroscience: timing of activity and communication between brain regions."
+  favicon: files/favicon.png
+  image: files/social-card.png        # preview image when the link is shared
+  open-graph: true                    # previews on LinkedIn, WhatsApp, Slack
+  twitter-card: true                  # previews on X/Twitter
   navbar:
     left:                       # centred by styles.css
       - href: index.qmd
@@ -24,6 +28,10 @@ format:
     theme:
       dark: [cyborg, custom-dark.scss]     # listed first = default
       light: [flatly, custom-light.scss]
-    css: styles.css
+    css: [styles.css, toggle-icons.css]
     toc: false
     page-layout: article
+    link-external-newwindow: true          # other websites open in a new tab
+    include-after-body:
+      - pdf-newtab.html                    # PDFs open in a new tab
+      - analytics.html                     # GoatCounter visitor counts

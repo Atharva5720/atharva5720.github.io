@@ -1,0 +1,7 @@
+<script>
+// Open every PDF link (CV, slides) in a new tab
+document.querySelectorAll('a[href$=".pdf"]').forEach(function (a) {
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+</script>

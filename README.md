@@ -1,56 +1,42 @@
-# Personal website (Quarto + GitHub Pages)
+# atharva5720.github.io
 
-## One-time setup
+Personal website built with [Quarto](https://quarto.org) and published on GitHub Pages from the `gh-pages` branch.
 
-1. Install [Quarto](https://quarto.org/docs/get-started/) and [Git](https://git-scm.com/downloads). RStudio already supports Quarto.
-2. Unzip this folder. In RStudio: File → New Project → Existing Directory → choose this folder.
-3. In `_quarto.yml`, replace both `YOUR-GITHUB-USERNAME` placeholders with your GitHub username.
-4. Put a public copy of your CV at `files/cv.pdf`. Leave your phone number out of this copy.
-5. Preview locally: in RStudio's **Terminal** tab, run `quarto preview`. Edits refresh in the browser.
+## Making changes
 
-## Publish
+Run these in RStudio's Terminal, from this folder.
 
-6. On GitHub, create a new **public, empty** repository named exactly `YOUR-GITHUB-USERNAME.github.io`. Don't add a README.
-7. In the Terminal, from this folder:
+1. Edit the files (see the table below).
+2. Preview: `quarto preview`. Check it in the browser, then press Ctrl+C.
+3. Save to GitHub:
 
    ```bash
-   git init
    git add .
-   git commit -m "First version of website"
-   git branch -M main
-   git remote add origin https://github.com/YOUR-GITHUB-USERNAME/YOUR-GITHUB-USERNAME.github.io.git
-   git push -u origin main
-   quarto publish gh-pages
+   git commit -m "Short note on what changed"
+   git push
    ```
 
-   Answer `Y` when asked. Quarto renders the site and pushes it to a `gh-pages` branch.
-8. On GitHub: repository → Settings → Pages → Source: **Deploy from a branch**, branch `gh-pages`, folder `/ (root)`. Save.
-9. After a minute or two, the site is live at `https://YOUR-GITHUB-USERNAME.github.io`.
+4. Publish the live site: `quarto publish gh-pages`.
+5. After 1–3 minutes, reload https://atharva5720.github.io with Ctrl+F5.
 
-## Updating later
+## Common changes
 
-Edit the `.qmd` files, then:
-
-```bash
-git add . && git commit -m "Update" && git push
-quarto publish gh-pages
-```
+- **New CV:** overwrite `files/cv.pdf` with the same name, then steps 3–5.
+- **Slide links:** put the PDF in `files/slides/`. In `talks.qmd`, `{.pill .off}` hides a link and `{.pill}` shows it.
+- **Theme:** colours and fonts are in `custom-dark.scss` (Cyborg, the default) and `custom-light.scss` (Flatly).
 
 ## Files
 
 | File | What it is |
 |---|---|
-| `_quarto.yml` | Site title, navigation bar, links, theme |
-| `index.qmd` | About page: headshot, profile links, bio and research interests |
-| `research.qmd` | Delay project and future directions |
+| `_quarto.yml` | Site settings: navbar, theme, favicon, link previews, scripts |
+| `index.qmd` | About page: bio, research interests, headshot and contact links |
+| `research.qmd` | Delay project and next questions |
 | `talks.qmd` | Publications, talks, team projects and writing, with link pills |
-| `cv.qmd` | CV as a web page, with a PDF download link |
-| `custom-dark.scss` / `custom-light.scss` | Violet accent, fonts and navbar colours for Cyborg (default) and Flatly |
-| `styles.css` | Centred tabs, softer underlines, link pills |
-| `files/` | `headshot.png` (placeholder, replace) and `cv.pdf` (add) |
-
-## Placeholders to fill
-
-- `YOUR-GITHUB-USERNAME`, `YOUR-ORCID-ID`, `YOUR-SCHOLAR-ID` in `_quarto.yml` and `index.qmd`. Delete a link you don't have.
-- `files/headshot.png`: replace with a square photo, keeping the name or updating `image:` in `index.qmd`.
-- `TODO` links in `talks.qmd`: replace with real URLs, or delete that pill.
+| `cv.qmd` | CV as a web page, with a PDF download button |
+| `custom-dark.scss` / `custom-light.scss` | Violet accent, fonts and navbar colours |
+| `styles.css` | Centred tabs, headshot card, link pills, table and heading styles |
+| `toggle-icons.css` | Sun and moon icons on the dark/light switch |
+| `pdf-newtab.html` | Opens PDF links in a new tab |
+| `analytics.html` | GoatCounter visitor counts (code: `atharva5720`) |
+| `files/` | Headshot, CV, slides, favicon and link preview image |
