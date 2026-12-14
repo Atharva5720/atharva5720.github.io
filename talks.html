@@ -33,6 +33,7 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<link href="./files/favicon.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -75,6 +76,17 @@ ul.task-list li input[type="checkbox"] {
 
 
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="toggle-icons.css">
+<meta property="og:title" content="Talks &amp; Outputs – Atharva Parolekar">
+<meta property="og:image" content="https://atharva5720.github.io/files/social-card.png">
+<meta property="og:site_name" content="Atharva Parolekar">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
+<meta name="twitter:title" content="Talks &amp; Outputs – Atharva Parolekar">
+<meta name="twitter:image" content="https://atharva5720.github.io/files/social-card.png">
+<meta name="twitter:image-height" content="630">
+<meta name="twitter:image-width" content="1200">
+<meta name="twitter:card" content="summary_large_image">
 </head>
 
 <body class="nav-fixed fullcontent quarto-dark"><script id="quarto-html-before-body" type="application/javascript">
@@ -311,6 +323,7 @@ HOW THE LINK PILLS WORK
 - A pill with {.pill .off} is hidden. Delete " .off" to show it: {.pill}
 - Slides kept in this site: save as PDF into files/slides/ and point the pill there.
 - Slides hosted elsewhere (Google Drive, Zenodo, OSF...): paste that URL instead.
+- PDFs and outside links open in a new tab automatically.
 -->
 <section id="publications" class="level2">
 <h2 class="anchored" data-anchor-id="publications">Publications</h2>
@@ -346,6 +359,16 @@ HOW THE LINK PILLS WORK
 </section>
 
 </main> <!-- /main -->
+<script>
+// Open every PDF link (CV, slides) in a new tab
+document.querySelectorAll('a[href$=".pdf"]').forEach(function (a) {
+  a.target = "_blank";
+  a.rel = "noopener";
+});
+</script>
+<!-- GoatCounter: privacy-friendly visitor counts, no cookies, no consent banner needed.
+     Change "atharva5720" below if you picked a different code when signing up. -->
+<script data-goatcounter="https://atharva5720.goatcounter.com/count" async="" src="//gc.zgo.at/count.js"></script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
@@ -446,6 +469,11 @@ HOW THE LINK PILLS WORK
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+            // target, if specified
+            link.setAttribute("target", "_blank");
+            if (link.getAttribute("rel") === null) {
+              link.setAttribute("rel", "noopener");
+            }
         }
       }
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
